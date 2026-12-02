@@ -399,12 +399,12 @@ CSA publishes **Consensus Assessment Initiative Questionnaire (CAIQ)** and mappi
 
 ## Appendix B — Related Reference Designs
 
-- [NIST SP 800-53 Rev. 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md)
-- [NIST SP 800-171 Rev. 3](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-171/CSW-NIST-800-171-Technical-Runbook.md)
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md)
-- [PCI DSS v4](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/PCI-DSS-v4/CSW-PCI-DSS-Technical-Runbook.md)
-- [SOC 2](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/SOC2/CSW-SOC2-Technical-Runbook.md)
-- [NIST SP 800-207 (Zero Trust)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md)
+- [NIST SP 800-53 Rev. 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md)
+- [NIST SP 800-171 Rev. 3](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-171/CSW-NIST-800-171-Reference-Design.md)
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md)
+- [PCI DSS v4](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/PCI-DSS-v4/CSW-PCI-DSS-Reference-Design.md)
+- [SOC 2](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/SOC2/CSW-SOC2-Reference-Design.md)
+- [NIST SP 800-207 (Zero Trust)](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md)
 
 ---
 
@@ -420,4 +420,4 @@ CSA publishes **Consensus Assessment Initiative Questionnaire (CAIQ)** and mappi
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
